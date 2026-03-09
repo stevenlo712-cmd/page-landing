@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+ <link rel="icon" href="./favicon.ico" type="image/x-icon" sizes="48x48">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SMKS Sultan Iskandar Muda</title>
+
+<style>
+
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI', Arial, sans-serif;
+}
+
+body{
+background:#eef2f7;
+display:flex;
+justify-content:center;
+}
+
+/* CONTAINER */
+
+.container{
+width:100%;
+max-width:420px;
+background:white;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* HEADER */
+
+header{
+display:flex;
+align-items:center;
+gap:12px;
+padding:15px 18px;
+background:#1e3a8a;
+color:white;
+}
+
+.logo{
+width:55px;
+flex-shrink:0;
+}
+
+.logo img{
+width:100%;
+}
+
+header h3{
+font-size:16px;
+white-space:nowrap;
+font-weight:600;
+}
+
+/* HERO */
+
+.hero{
+padding:40px 22px;
+text-align:center;
+background:linear-gradient(135deg,#2563eb,#1e40af);
+color:white;
+}
+
+.hero h1{
+font-size:24px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:14px;
+opacity:0.9;
+margin-bottom:20px;
+}
+
+/* BUTTON HERO */
+
+.hero button{
+padding:12px 22px;
+border:none;
+border-radius:10px;
+background:white;
+color:#1e40af;
+font-weight:600;
+cursor:pointer;
+transition:0.3s;
+}
+
+.hero button:hover{
+transform:scale(1.05);
+}
+
+/* SECTION */
+
+.section{
+padding:30px 22px;
+}
+
+.section h2{
+font-size:20px;
+margin-bottom:18px;
+color:#1e293b;
+}
+
+/* FASILITAS */
+
+.fasilitas{
+display:flex;
+flex-direction:column;
+gap:18px;
+}
+
+.fasilitas-box{
+background:#f8fafc;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 3px 10px rgba(0,0,0,0.05);
+cursor:pointer;
+}
+
+/* GAMBAR */
+
+.fasilitas-box img{
+width:100%;
+display:block;
+transition:0.35s ease;
+}
+
+/* ANIMASI HOVER GAMBAR */
+
+.fasilitas-box:hover img{
+transform:scale(1.06);
+}
+
+.fasilitas-box p{
+padding:12px;
+font-size:14px;
+color:#334155;
+}
+
+/* JURUSAN */
+
+.jurusan{
+display:flex;
+flex-direction:column;
+gap:12px;
+}
+
+.jurusan-box{
+background:#f1f5f9;
+padding:15px;
+border-radius:10px;
+font-size:14px;
+font-weight:500;
+}
+
+/* TESTIMONI */
+
+.testimoni{
+display:flex;
+flex-direction:column;
+gap:14px;
+}
+
+.testi-box{
+background:#f8fafc;
+padding:16px;
+border-radius:10px;
+font-size:14px;
+}
+
+.star{
+color:#fbbf24;
+margin-bottom:6px;
+}
+
+/* CTA */
+
+.cta{
+background:#2563eb;
+color:white;
+text-align:center;
+padding:35px 22px;
+}
+
+.cta p{
+font-size:14px;
+opacity:0.9;
+}
+
+/* BUTTON HUBUNGI SEKOLAH */
+
+.cta button{
+margin-top:15px;
+padding:12px 22px;
+border:none;
+border-radius:10px;
+background:white;
+color:#2563eb;
+font-weight:600;
+cursor:pointer;
+transition:0.3s;
+}
+
+.cta button:hover{
+transform:scale(1.05);
+}
+
+/* FOOTER */
+
+footer{
+background:#0f172a;
+color:white;
+padding:25px 20px;
+text-align:center;
+}
+
+footer h3{
+margin-bottom:10px;
+font-size:18px;
+}
+
+footer p{
+font-size:14px;
+opacity:0.8;
+margin:5px 0;
+}
+
+.copyright{
+margin-top:15px;
+font-size:12px;
+opacity:0.6;
+}
+
+</style>
+</head>
+
+
+<body>
+
+<div class="container">
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo">
+<img src="https://ypsim.com/_next/image?url=%2Fimages%2Flogo-white.png&w=256&q=75">
+</div>
+
+<h3>SMKS Sultan Iskandar Muda</h3>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>Sekolah Kejuruan Berkualitas</h1>
+
+<p>Mencetak generasi muda yang siap kerja dengan fasilitas modern dan jurusan unggulan.</p>
+
+<button><a class="btn" href="daftar.html">Daftar</a></button>
+
+</section>
+
+
+<!-- FASILITAS -->
+
+<section class="section">
+
+<h2>Fasilitas Sekolah</h2>
+
+<div class="fasilitas">
+
+<div class="fasilitas-box">
+<img src="https://ypsim.com/_next/image?url=%2Fimages%2Ffacilities%2Fstudio.jpg&w=1920&q=75">
+<p>Ruang Studio Fotografi</p>
+</div>
+
+<div class="fasilitas-box">
+<img src="https://ypsim.com/_next/image?url=%2Fimages%2Ffacilities%2Fruang-editing.jpg&w=1920&q=75">
+<p>Lab Editing</p>
+</div>
+
+<div class="fasilitas-box">
+<img src="https://ypsim.com/_next/image?url=%2Fimages%2Ffacilities%2Fruang-audio.jpg&w=1920&q=75">
+<p>Ruang Audio</p>
+</div>
+
+<div class="fasilitas-box">
+<img src="https://ypsim.com/_next/image?url=%2Fimages%2Ffacilities%2Fruang-kelas.jpg&w=1920&q=75">
+<p>Kelas Bersih dan Nyaman</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- JURUSAN -->
+
+<section class="section">
+
+<h2>Jurusan</h2>
+
+<div class="jurusan">
+
+<div class="jurusan-box">💻 Rekayasa Perangkat Lunak (RPL)</div>
+
+<div class="jurusan-box">🎨 Desain Komunikasi Visual (DKV)</div>
+
+<div class="jurusan-box">📊 Akuntansi Keuangan Lembaga</div>
+
+</div>
+
+</section>
+
+
+<!-- TESTIMONI -->
+
+<section class="section">
+
+<h2>Testimoni Siswa</h2>
+
+<div class="testimoni">
+
+<div class="testi-box">
+<div class="star">★★★★★</div>
+Sekolahnya nyaman dan fasilitasnya lengkap.
+</div>
+
+<div class="testi-box">
+<div class="star">★★★★★</div>
+Guru-gurunya ramah dan materi mudah dipahami.
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CTA -->
+
+<section class="cta">
+
+<h2>Bergabung Bersama Kami</h2>
+
+<p>Wujudkan masa depanmu bersama SMKS Sultan Iskandar Muda.</p>
+
+<button><a class="btn" href="hubungi.html">Hubungi sekolah</a></button>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<h3>Kontak Sekolah</h3>
+
+<p>Jl. Sunggal Gg. Bakul Pekan 1 Sunggal, Medan Sunggal</p>
+
+<p>Kontak: (061) 8457702</p>
+
+<div class="copyright">
+© 2026 SMKS Sultan Iskandar Muda
+</div>
+
+</footer>
+
+</div>
+
+</body>
+</html>
